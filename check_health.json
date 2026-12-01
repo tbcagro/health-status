@@ -176,11 +176,11 @@
         },
         {
           "nome": "tbcagro.app.v1.core.contexto.tlpp",
-          "data": "07/11/2026"
+          "data": "01/12/2026"
         },
         {
           "nome": "tbcagro.app.v1.core.log_operacao.tlpp",
-          "data": "28/10/2026"
+          "data": "01/12/2026"
         },
         {
           "nome": "tbcagro.fiscal.impostos.simulacao.tlpp",
@@ -4210,6 +4210,24 @@
       "ponto_de_entrada": [],
       "totais": {
         "fontes": 3,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "UBA_APP": {
+      "fontes": [
+        {
+          "nome": "tbcagro.app.v1.uba.romaneios_fardoes.controller.tlpp",
+          "data": "01/12/2026"
+        },
+        {
+          "nome": "tbcagro.app.v1.uba.romaneios_fardoes.service.tlpp",
+          "data": "01/12/2026"
+        }
+      ],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 2,
         "pontos_entrada": 0
       },
       "downloads": []
