@@ -1170,7 +1170,23 @@
         "fontes": 10,
         "pontos_entrada": 2
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-faturamento-v1_1_1_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Faturamento-v1.1.1/templates-faturamento-v1_1_1_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-faturamento-v1_1_1_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Faturamento-v1.1.1/templates-faturamento-v1_1_1_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-faturamento-v1_1_1_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Faturamento-v1.1.1/templates-faturamento-v1_1_1_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FAT_DICIONARIO": {
       "fontes": [],
@@ -1179,7 +1195,23 @@
         "fontes": 0,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-faturamento-v1_1_1_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Faturamento-v1.1.1/templates-faturamento-v1_1_1_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-faturamento-v1_1_1_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Faturamento-v1.1.1/templates-faturamento-v1_1_1_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-faturamento-v1_1_1_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Faturamento-v1.1.1/templates-faturamento-v1_1_1_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_CESSAO_DE_CREDITO": {
       "fontes": [
@@ -1398,7 +1430,23 @@
         "fontes": 24,
         "pontos_entrada": 14
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_9_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_9_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_9_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_DERIVATIVOS": {
       "fontes": [
@@ -1485,7 +1533,23 @@
         "fontes": 11,
         "pontos_entrada": 4
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_9_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_9_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_9_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_DICIONARIO": {
       "fontes": [],
@@ -1494,7 +1558,23 @@
         "fontes": 0,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_9_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_9_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_9_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_GESTAO_PROJETOS": {
       "fontes": [
@@ -2225,7 +2305,23 @@
         "fontes": 76,
         "pontos_entrada": 52
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_9_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_9_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_9_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_RDV": {
       "fontes": [
@@ -2300,7 +2396,23 @@
         "fontes": 10,
         "pontos_entrada": 3
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_9_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_9_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_9_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.9.0/templates-financeiro-v1_9_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIS_CONFIGURADOR_TRIBUTOS": {
       "fontes": [
@@ -2615,7 +2727,23 @@
         "fontes": 2,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_BARTER": {
       "fontes": [
@@ -2758,7 +2886,23 @@
         "fontes": 17,
         "pontos_entrada": 8
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_BONUS_AGIOS_DESAGIOS": {
       "fontes": [
@@ -2780,7 +2924,23 @@
         "fontes": 3,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_CLASSIFICACAO_DE_CARGA": {
       "fontes": [
@@ -2815,7 +2975,23 @@
         "fontes": 4,
         "pontos_entrada": 1
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_COMPRA_VENDA_ENTIDADES": {
       "fontes": [
@@ -2962,7 +3138,23 @@
         "fontes": 12,
         "pontos_entrada": 11
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_DICIONARIO": {
       "fontes": [],
@@ -2971,7 +3163,23 @@
         "fontes": 0,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_EXPORTACAO_DIRETA": {
       "fontes": [
@@ -3046,7 +3254,23 @@
         "fontes": 4,
         "pontos_entrada": 6
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_FACILITADOR_ROMANEIO": {
       "fontes": [
@@ -3085,7 +3309,23 @@
         "fontes": 3,
         "pontos_entrada": 2
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_FECHAMENTO_FINANCEIRO": {
       "fontes": [
@@ -3216,7 +3456,23 @@
         "fontes": 10,
         "pontos_entrada": 10
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_REPLICADOR_ROMANEIO": {
       "fontes": [
@@ -3271,7 +3527,23 @@
         "fontes": 7,
         "pontos_entrada": 2
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_SELECAO_LOTES_ROMANEIO": {
       "fontes": [
@@ -3334,7 +3606,23 @@
         "fontes": 5,
         "pontos_entrada": 4
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "OG_TELA_REDUZIDA_DE_CLASSIFICACAO": {
       "fontes": [
@@ -3352,7 +3640,23 @@
         "fontes": 2,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-og-v1_36_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-og-v1_36_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-og-v1_36_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-OG-v1.36.0/templates-og-v1_36_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "RECEITUARIO_BASE": {
       "fontes": [
@@ -3526,7 +3830,23 @@
         "fontes": 41,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-receituario-v1_8_5_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-receituario-v1_8_5_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-receituario-v1_8_5_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "RECEITUARIO_CANASSA": {
       "fontes": [
@@ -3632,7 +3952,23 @@
         "fontes": 24,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-receituario-v1_8_5_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-receituario-v1_8_5_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-receituario-v1_8_5_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "RECEITUARIO_COACRIS_BASE": {
       "fontes": [
@@ -3770,7 +4106,23 @@
         "fontes": 32,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-receituario-v1_8_5_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-receituario-v1_8_5_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-receituario-v1_8_5_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "RECEITUARIO_CONCEITO": {
       "fontes": [
@@ -3872,7 +4224,23 @@
         "fontes": 23,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-receituario-v1_8_5_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-receituario-v1_8_5_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-receituario-v1_8_5_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "RECEITUARIO_COTRIEL": {
       "fontes": [
@@ -4046,7 +4414,23 @@
         "fontes": 41,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-receituario-v1_8_5_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-receituario-v1_8_5_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-receituario-v1_8_5_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Receituario-v1.8.5/templates-receituario-v1_8_5_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "SAMPLES-SMARTX_ADVPLCALL": {
       "fontes": [
@@ -4230,7 +4614,23 @@
         "fontes": 2,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-uba-v1_7_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-uba-v1_7_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-uba-v1_7_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "UBA_CLASSIFICACAO": {
       "fontes": [
@@ -4260,7 +4660,23 @@
         "fontes": 5,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-uba-v1_7_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-uba-v1_7_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-uba-v1_7_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "UBA_EMBLOCAMENTO": {
       "fontes": [
@@ -4295,7 +4711,23 @@
         "fontes": 4,
         "pontos_entrada": 1
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-uba-v1_7_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-uba-v1_7_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-uba-v1_7_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "UBA_INTEGRACAO_TALHAO_PIMS": {
       "fontes": [
@@ -4326,7 +4758,23 @@
         "fontes": 3,
         "pontos_entrada": 1
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-uba-v1_7_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-uba-v1_7_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-uba-v1_7_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "UBA_PRECIFICACAO": {
       "fontes": [
@@ -4421,7 +4869,23 @@
         "fontes": 9,
         "pontos_entrada": 6
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-uba-v1_7_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-uba-v1_7_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-uba-v1_7_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-UBA-v1.7.0/templates-uba-v1_7_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "UBS_APP": {
       "fontes": [
