@@ -1113,11 +1113,11 @@
         },
         {
           "nome": "tbcagro.faturamento.anuidade.geracao.tlpp",
-          "data": "16/11/2026"
+          "data": "01/12/2026"
         },
         {
           "nome": "tbcagro.faturamento.anuidade.grupo.tlpp",
-          "data": "16/11/2026"
+          "data": "01/12/2026"
         },
         {
           "nome": "tbcagro.faturamento.anuidade.modalidade.tlpp",
@@ -1129,7 +1129,7 @@
         },
         {
           "nome": "tbcagro.faturamento.anuidade.notadebito.tlpp",
-          "data": "16/11/2026"
+          "data": "01/12/2026"
         },
         {
           "nome": "tbcagro.faturamento.anuidade.regra.tlpp",
@@ -1137,7 +1137,7 @@
         },
         {
           "nome": "tbcagro.faturamento.anuidade.relatorio.tlpp",
-          "data": "16/11/2026"
+          "data": "01/12/2026"
         },
         {
           "nome": "tbcagro.faturamento.anuidade.repositorio.tlpp",
