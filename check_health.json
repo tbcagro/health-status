@@ -1512,7 +1512,7 @@
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.acesso.tlpp",
-          "data": "16/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.carga_rubricas.tlpp",
@@ -1543,8 +1543,12 @@
           "data": "02/12/2026"
         },
         {
+          "nome": "tbcagro.financeiro.gestao_projetos.consulta_rdv.tlpp",
+          "data": "04/12/2026"
+        },
+        {
           "nome": "tbcagro.financeiro.gestao_projetos.consumo.tlpp",
-          "data": "01/12/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.entidade.mvc.tlpp",
@@ -1644,7 +1648,7 @@
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.rateio_rdv.tlpp",
-          "data": "03/12/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.rateio_titulo.tlpp",
@@ -1652,7 +1656,7 @@
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.rateio_titulo.view.tlpp",
-          "data": "26/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.reembolso.tlpp",
@@ -1816,7 +1820,7 @@
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.saldo.tlpp",
-          "data": "03/12/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.titulo_devolucao.tlpp",
@@ -2246,7 +2250,7 @@
         }
       ],
       "totais": {
-        "fontes": 80,
+        "fontes": 81,
         "pontos_entrada": 52
       },
       "downloads": []
@@ -2255,7 +2259,7 @@
       "fontes": [
         {
           "nome": "tbcagro.financeiro.rdv.api.controller.tlpp",
-          "data": "25/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.rdv.api.data.tlpp",
@@ -2263,7 +2267,7 @@
         },
         {
           "nome": "tbcagro.financeiro.rdv.api.service.tlpp",
-          "data": "25/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.rdv.cartao.tlpp",
@@ -2291,7 +2295,7 @@
         },
         {
           "nome": "tbcagro.financeiro.rdv.tlpp",
-          "data": "26/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.rdv.validacao.tlpp",
