@@ -1406,7 +1406,23 @@
         "fontes": 24,
         "pontos_entrada": 14
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_DERIVATIVOS": {
       "fontes": [
@@ -1493,7 +1509,23 @@
         "fontes": 11,
         "pontos_entrada": 4
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_DICIONARIO": {
       "fontes": [],
@@ -1502,7 +1534,23 @@
         "fontes": 0,
         "pontos_entrada": 0
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_GESTAO_PROJETOS": {
       "fontes": [
@@ -2233,7 +2281,23 @@
         "fontes": 76,
         "pontos_entrada": 52
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIN_RDV": {
       "fontes": [
@@ -2312,7 +2376,23 @@
         "fontes": 11,
         "pontos_entrada": 3
       },
-      "downloads": []
+      "downloads": [
+        {
+          "versao_protheus": "P2510",
+          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
+        },
+        {
+          "versao_protheus": "P2610",
+          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
+          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
+        }
+      ],
+      "dicionario_zip": {
+        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
+        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
+        "pasta": "Genericos"
+      }
     },
     "FIS_CONFIGURADOR_TRIBUTOS": {
       "fontes": [
