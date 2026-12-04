@@ -159,6 +159,10 @@
           "data": "02/12/2026"
         },
         {
+          "nome": "GuiaModulo.tlpp",
+          "data": "04/12/2026"
+        },
+        {
           "nome": "IAGPAINE.prw",
           "data": "15/04/2026"
         },
@@ -217,7 +221,7 @@
       ],
       "ponto_de_entrada": [],
       "totais": {
-        "fontes": 15,
+        "fontes": 16,
         "pontos_entrada": 0
       },
       "downloads": []
@@ -1057,6 +1061,15 @@
       "downloads": []
     },
     "DOCS_PLANS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_FIN_GESTAO_PROJETOS": {
       "fontes": [],
       "ponto_de_entrada": [],
       "totais": {
