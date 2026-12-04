@@ -3040,7 +3040,7 @@
       "ponto_de_entrada": [
         {
           "funcao": "M460FIM",
-          "data": "21/01/2026",
+          "data": "04/12/2026",
           "arquivo": "templates/Pontos de Entrada/05 - Faturamento/M460FIM.prw",
           "linha": 10,
           "licenca": null,
@@ -4831,11 +4831,11 @@
       "fontes": [
         {
           "nome": "IAG67A04.PRW",
-          "data": "24/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "IAG67A05.PRW",
-          "data": "27/08/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "IAG67R02.PRW",
@@ -4851,20 +4851,48 @@
         },
         {
           "nome": "IAG67R05.PRW",
-          "data": "07/10/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "IAG67R16.tlpp",
-          "data": "07/10/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "IAG67R17.tlpp",
-          "data": "24/11/2026"
+          "data": "04/12/2026"
+        },
+        {
+          "nome": "tbcagro.ubs.assinatura.assinantes.tlpp",
+          "data": "04/12/2026"
+        },
+        {
+          "nome": "tbcagro.ubs.assinatura.documentos.tlpp",
+          "data": "04/12/2026"
+        },
+        {
+          "nome": "tbcagro.ubs.assinatura.js.tlpp",
+          "data": "04/12/2026"
+        },
+        {
+          "nome": "tbcagro.ubs.assinatura.motor.tlpp",
+          "data": "04/12/2026"
+        },
+        {
+          "nome": "tbcagro.ubs.assinatura.pdfjs.tlpp",
+          "data": "04/12/2026"
+        },
+        {
+          "nome": "tbcagro.ubs.assinatura.posicao.tlpp",
+          "data": "04/12/2026"
+        },
+        {
+          "nome": "tbcagro.ubs.termos.painel_nf.tlpp",
+          "data": "04/12/2026"
         }
       ],
       "ponto_de_entrada": [],
       "totais": {
-        "fontes": 8,
+        "fontes": 15,
         "pontos_entrada": 0
       },
       "downloads": []
