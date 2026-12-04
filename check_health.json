@@ -1406,23 +1406,7 @@
         "fontes": 24,
         "pontos_entrada": 14
       },
-      "downloads": [
-        {
-          "versao_protheus": "P2510",
-          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
-        },
-        {
-          "versao_protheus": "P2610",
-          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
-        }
-      ],
-      "dicionario_zip": {
-        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
-        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
-        "pasta": "Genericos"
-      }
+      "downloads": []
     },
     "FIN_DERIVATIVOS": {
       "fontes": [
@@ -1509,23 +1493,7 @@
         "fontes": 11,
         "pontos_entrada": 4
       },
-      "downloads": [
-        {
-          "versao_protheus": "P2510",
-          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
-        },
-        {
-          "versao_protheus": "P2610",
-          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
-        }
-      ],
-      "dicionario_zip": {
-        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
-        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
-        "pasta": "Genericos"
-      }
+      "downloads": []
     },
     "FIN_DICIONARIO": {
       "fontes": [],
@@ -1534,23 +1502,7 @@
         "fontes": 0,
         "pontos_entrada": 0
       },
-      "downloads": [
-        {
-          "versao_protheus": "P2510",
-          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
-        },
-        {
-          "versao_protheus": "P2610",
-          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
-        }
-      ],
-      "dicionario_zip": {
-        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
-        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
-        "pasta": "Genericos"
-      }
+      "downloads": []
     },
     "FIN_GESTAO_PROJETOS": {
       "fontes": [
@@ -1743,8 +1695,12 @@
           "data": "26/11/2026"
         },
         {
+          "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.fundeagro.conciliacao.tlpp",
+          "data": "04/12/2026"
+        },
+        {
           "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.fundeagro.devolucao.tlpp",
-          "data": "26/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.fundeagro.execucao.tlpp",
@@ -1775,6 +1731,10 @@
           "data": "26/11/2026"
         },
         {
+          "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.iba.conciliacao.tlpp",
+          "data": "04/12/2026"
+        },
+        {
           "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.iba.conferencia.tlpp",
           "data": "16/11/2026"
         },
@@ -1803,6 +1763,10 @@
           "data": "26/11/2026"
         },
         {
+          "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.leitura.banco.tlpp",
+          "data": "04/12/2026"
+        },
+        {
           "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.leitura.reembolso.tlpp",
           "data": "16/11/2026"
         },
@@ -1815,8 +1779,12 @@
           "data": "26/11/2026"
         },
         {
+          "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.prodeagro.conciliacao.tlpp",
+          "data": "04/12/2026"
+        },
+        {
           "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.prodeagro.devolucao.tlpp",
-          "data": "26/11/2026"
+          "data": "04/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.gestao_projetos.relatorio.prestacao.prodeagro.execucao.tlpp",
@@ -2278,26 +2246,10 @@
         }
       ],
       "totais": {
-        "fontes": 76,
+        "fontes": 80,
         "pontos_entrada": 52
       },
-      "downloads": [
-        {
-          "versao_protheus": "P2510",
-          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
-        },
-        {
-          "versao_protheus": "P2610",
-          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
-        }
-      ],
-      "dicionario_zip": {
-        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
-        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
-        "pasta": "Genericos"
-      }
+      "downloads": []
     },
     "FIN_RDV": {
       "fontes": [
@@ -2376,23 +2328,7 @@
         "fontes": 11,
         "pontos_entrada": 3
       },
-      "downloads": [
-        {
-          "versao_protheus": "P2510",
-          "arquivo": "templates-financeiro-v1_11_0_2510.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2510.ptm"
-        },
-        {
-          "versao_protheus": "P2610",
-          "arquivo": "templates-financeiro-v1_11_0_2610.ptm",
-          "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_2610.ptm"
-        }
-      ],
-      "dicionario_zip": {
-        "arquivo": "templates-financeiro-v1_11_0_dicionario.zip",
-        "url": "https://github.com/tbcagro/inovacao/releases/download/Templates-Financeiro-v1.11.0/templates-financeiro-v1_11_0_dicionario.zip",
-        "pasta": "Genericos"
-      }
+      "downloads": []
     },
     "FIS_CONFIGURADOR_TRIBUTOS": {
       "fontes": [
