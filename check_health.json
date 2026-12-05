@@ -1078,6 +1078,15 @@
       },
       "downloads": []
     },
+    "DOCUMENTACAO_UBS_QUALIDADE_SEMENTES": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
     "EST_LAUDOS_DE_LOTES": {
       "fontes": [
         {
@@ -4839,15 +4848,15 @@
         },
         {
           "nome": "IAG67R02.PRW",
-          "data": "24/11/2026"
+          "data": "05/12/2026"
         },
         {
           "nome": "IAG67R03.PRW",
-          "data": "07/10/2026"
+          "data": "05/12/2026"
         },
         {
           "nome": "IAG67R04.PRW",
-          "data": "25/08/2026"
+          "data": "05/12/2026"
         },
         {
           "nome": "IAG67R05.PRW",
