@@ -819,7 +819,7 @@
         },
         {
           "nome": "GravaParcelasPreNota.TLPP",
-          "data": "15/06/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "ImportacaoPedidoPreNotaDocEntrada.TLPP",
@@ -827,7 +827,7 @@
         },
         {
           "nome": "IncluiBotaoTelaPedidoNota.TLPP",
-          "data": "27/11/2025"
+          "data": "06/12/2026"
         },
         {
           "nome": "TelaParcelas.TLPP",
@@ -1232,7 +1232,7 @@
         },
         {
           "nome": "TAG06A01.prw",
-          "data": "26/06/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "TAG06A02.prw",
@@ -1304,7 +1304,7 @@
         },
         {
           "nome": "TAG06E03.tlpp",
-          "data": "25/09/2025"
+          "data": "06/12/2026"
         },
         {
           "nome": "TAG06E04.tlpp",
@@ -1312,7 +1312,7 @@
         },
         {
           "nome": "TAG06R01.tlpp",
-          "data": "03/03/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "TAG06R02.tlpp",
@@ -1459,7 +1459,7 @@
         },
         {
           "nome": "tbcagro.financeiro.derivativos.consulta_variacao.tlpp",
-          "data": "30/12/2025"
+          "data": "06/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.derivativos.contabiliza_variacao.tlpp",
@@ -1471,11 +1471,11 @@
         },
         {
           "nome": "tbcagro.financeiro.derivativos.liquidar_ndf.tlpp",
-          "data": "30/12/2025"
+          "data": "06/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.derivativos.titulos.tlpp",
-          "data": "30/12/2025"
+          "data": "06/12/2026"
         },
         {
           "nome": "tbcagro.financeiro.derivativos.validacao_modelo.tlpp",
@@ -1483,7 +1483,7 @@
         },
         {
           "nome": "tbcagro.financeiro.derivativos.validacao_pe.tlpp",
-          "data": "18/02/2026"
+          "data": "06/12/2026"
         }
       ],
       "ponto_de_entrada": [
