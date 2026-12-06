@@ -46,11 +46,11 @@
         },
         {
           "nome": "IAG00G09.prw",
-          "data": "09/11/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "IAG00G10.prw",
-          "data": "09/11/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "IAG00G11.prw",
@@ -2127,6 +2127,14 @@
           "tipo": "padrao"
         },
         {
+          "funcao": "FI040ROT",
+          "data": "16/11/2026",
+          "arquivo": "templates/Pontos de Entrada/06 - Financeiro/FI040ROT.prw",
+          "linha": 19,
+          "licenca": null,
+          "tipo": "proprio"
+        },
+        {
           "funcao": "M103DSE2",
           "data": "16/11/2026",
           "arquivo": "templates/Pontos de Entrada/02 - Compras/M103DSE2.prw",
@@ -2265,7 +2273,7 @@
       ],
       "totais": {
         "fontes": 81,
-        "pontos_entrada": 51
+        "pontos_entrada": 52
       },
       "downloads": []
     },
@@ -2318,6 +2326,22 @@
       ],
       "ponto_de_entrada": [
         {
+          "funcao": "DO",
+          "data": "01/12/2026",
+          "arquivo": "templates/Pontos de Entrada/06 - Financeiro/F050ROT.prw",
+          "linha": 20,
+          "licenca": null,
+          "tipo": "padrao"
+        },
+        {
+          "funcao": "F050ROT",
+          "data": "01/12/2026",
+          "arquivo": "templates/Pontos de Entrada/06 - Financeiro/F050ROT.prw",
+          "linha": 37,
+          "licenca": null,
+          "tipo": "proprio"
+        },
+        {
           "funcao": "MT140PC",
           "data": "16/11/2026",
           "arquivo": "templates/Pontos de Entrada/02 - Compras/MT140PC.tlpp",
@@ -2328,7 +2352,7 @@
       ],
       "totais": {
         "fontes": 11,
-        "pontos_entrada": 1
+        "pontos_entrada": 3
       },
       "downloads": []
     },
@@ -2728,10 +2752,26 @@
           "tipo": "padrao"
         },
         {
+          "funcao": "MA410MNU",
+          "data": "28/05/2026",
+          "arquivo": "templates/Pontos de Entrada/05 - Faturamento/MA410MNU.prw",
+          "linha": 10,
+          "licenca": null,
+          "tipo": "padrao"
+        },
+        {
           "funcao": "MT410ACE",
           "data": "14/05/2025",
           "arquivo": "templates/Pontos de Entrada/05 - Faturamento/MT410ACE.prw",
           "linha": 10,
+          "licenca": null,
+          "tipo": "padrao"
+        },
+        {
+          "funcao": "MT410CPY",
+          "data": "28/05/2026",
+          "arquivo": "templates/Pontos de Entrada/05 - Faturamento/MT410CPY.prw",
+          "linha": 11,
           "licenca": null,
           "tipo": "padrao"
         },
@@ -2770,7 +2810,7 @@
       ],
       "totais": {
         "fontes": 17,
-        "pontos_entrada": 6
+        "pontos_entrada": 8
       },
       "downloads": []
     },
@@ -3008,6 +3048,14 @@
       ],
       "ponto_de_entrada": [
         {
+          "funcao": "M460FIM",
+          "data": "04/12/2026",
+          "arquivo": "templates/Pontos de Entrada/05 - Faturamento/M460FIM.prw",
+          "linha": 10,
+          "licenca": null,
+          "tipo": "padrao"
+        },
+        {
           "funcao": "MTXMOEDA",
           "data": "25/03/2026",
           "arquivo": "templates/Pontos de Entrada/05 - Faturamento/MTXMOEDA.prw",
@@ -3024,25 +3072,9 @@
           "tipo": "padrao"
         },
         {
-          "funcao": "OGA250",
-          "data": "26/05/2026",
-          "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/PE_OGA250.prw",
-          "linha": 10,
-          "licenca": null,
-          "tipo": "padrao"
-        },
-        {
           "funcao": "OGX008PG",
           "data": "18/02/2026",
           "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/OGX008PG.prw",
-          "linha": 10,
-          "licenca": null,
-          "tipo": "padrao"
-        },
-        {
-          "funcao": "OGX008PV",
-          "data": "26/05/2026",
-          "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/OGX008PV.prw",
           "linha": 10,
           "licenca": null,
           "tipo": "padrao"
@@ -3066,7 +3098,7 @@
       ],
       "totais": {
         "fontes": 4,
-        "pontos_entrada": 7
+        "pontos_entrada": 6
       },
       "downloads": []
     },
@@ -3085,10 +3117,27 @@
           "data": "06/11/2026"
         }
       ],
-      "ponto_de_entrada": [],
+      "ponto_de_entrada": [
+        {
+          "funcao": "OG250ATUC",
+          "data": "07/11/2026",
+          "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/PE_OG250ATUC.PRW",
+          "linha": 21,
+          "licenca": null,
+          "tipo": "padrao"
+        },
+        {
+          "funcao": "OGA250",
+          "data": "26/05/2026",
+          "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/PE_OGA250.prw",
+          "linha": 10,
+          "licenca": null,
+          "tipo": "padrao"
+        }
+      ],
       "totais": {
         "fontes": 3,
-        "pontos_entrada": 0
+        "pontos_entrada": 2
       },
       "downloads": []
     },
@@ -3311,18 +3360,18 @@
           "tipo": "padrao"
         },
         {
-          "funcao": "OG250ATUC",
-          "data": "07/11/2026",
-          "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/PE_OG250ATUC.PRW",
-          "linha": 21,
-          "licenca": null,
-          "tipo": "padrao"
-        },
-        {
           "funcao": "OG251MNU",
           "data": "18/02/2026",
           "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/OG251MNU.PRW",
           "linha": 15,
+          "licenca": null,
+          "tipo": "padrao"
+        },
+        {
+          "funcao": "OGX008PV",
+          "data": "26/05/2026",
+          "arquivo": "templates/Pontos de Entrada/67 - Agroindustria/OGX008PV.prw",
+          "linha": 10,
           "licenca": null,
           "tipo": "padrao"
         },
@@ -3526,27 +3575,10 @@
           "data": "25/08/2025"
         }
       ],
-      "ponto_de_entrada": [
-        {
-          "funcao": "MA410MNU",
-          "data": "28/05/2026",
-          "arquivo": "templates/Pontos de Entrada/05 - Faturamento/MA410MNU.prw",
-          "linha": 10,
-          "licenca": null,
-          "tipo": "padrao"
-        },
-        {
-          "funcao": "MT410CPY",
-          "data": "28/05/2026",
-          "arquivo": "templates/Pontos de Entrada/05 - Faturamento/MT410CPY.prw",
-          "linha": 11,
-          "licenca": null,
-          "tipo": "padrao"
-        }
-      ],
+      "ponto_de_entrada": [],
       "totais": {
         "fontes": 41,
-        "pontos_entrada": 2
+        "pontos_entrada": 0
       },
       "downloads": []
     },
@@ -3787,19 +3819,10 @@
           "data": "05/03/2026"
         }
       ],
-      "ponto_de_entrada": [
-        {
-          "funcao": "M460FIM",
-          "data": "04/12/2026",
-          "arquivo": "templates/Pontos de Entrada/05 - Faturamento/M460FIM.prw",
-          "linha": 10,
-          "licenca": null,
-          "tipo": "padrao"
-        }
-      ],
+      "ponto_de_entrada": [],
       "totais": {
         "fontes": 32,
-        "pontos_entrada": 1
+        "pontos_entrada": 0
       },
       "downloads": []
     },
@@ -4508,11 +4531,11 @@
       "fontes": [
         {
           "nome": "IAG67A01.PRW",
-          "data": "28/11/2025"
+          "data": "06/12/2026"
         },
         {
           "nome": "IAG67A07.PRW",
-          "data": "18/02/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "IAG67C01.PRW",
@@ -4524,7 +4547,7 @@
         },
         {
           "nome": "IAG67I01.TLPP",
-          "data": "18/06/2025"
+          "data": "06/12/2026"
         },
         {
           "nome": "IAG67I02.TLPP",
@@ -4594,7 +4617,7 @@
         },
         {
           "nome": "IAG67A03.PRW",
-          "data": "15/06/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "IAG67A06.PRW",
@@ -4694,7 +4717,7 @@
         },
         {
           "nome": "IAG67M10.PRW",
-          "data": "21/09/2026"
+          "data": "06/12/2026"
         },
         {
           "nome": "IAG67M13.PRW",
@@ -4876,35 +4899,10 @@
           "data": "04/12/2026"
         }
       ],
-      "ponto_de_entrada": [
-        {
-          "funcao": "DO",
-          "data": "01/12/2026",
-          "arquivo": "templates/Pontos de Entrada/06 - Financeiro/F050ROT.prw",
-          "linha": 20,
-          "licenca": null,
-          "tipo": "padrao"
-        },
-        {
-          "funcao": "F050ROT",
-          "data": "01/12/2026",
-          "arquivo": "templates/Pontos de Entrada/06 - Financeiro/F050ROT.prw",
-          "linha": 37,
-          "licenca": null,
-          "tipo": "proprio"
-        },
-        {
-          "funcao": "FI040ROT",
-          "data": "16/11/2026",
-          "arquivo": "templates/Pontos de Entrada/06 - Financeiro/FI040ROT.prw",
-          "linha": 19,
-          "licenca": null,
-          "tipo": "proprio"
-        }
-      ],
+      "ponto_de_entrada": [],
       "totais": {
         "fontes": 15,
-        "pontos_entrada": 3
+        "pontos_entrada": 0
       },
       "downloads": []
     },
