@@ -1239,10 +1239,6 @@
           "data": "26/06/2026"
         },
         {
-          "nome": "TAG06A03.tlpp",
-          "data": "07/11/2026"
-        },
-        {
           "nome": "TAG06A04.tlpp",
           "data": "22/02/2026"
         },
@@ -1313,10 +1309,6 @@
         {
           "nome": "TAG06R01.tlpp",
           "data": "06/12/2026"
-        },
-        {
-          "nome": "TAG06R02.tlpp",
-          "data": "25/09/2025"
         }
       ],
       "ponto_de_entrada": [
@@ -1434,7 +1426,7 @@
         }
       ],
       "totais": {
-        "fontes": 24,
+        "fontes": 22,
         "pontos_entrada": 14
       },
       "downloads": []
