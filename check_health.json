@@ -1213,6 +1213,24 @@
       },
       "downloads": []
     },
+    "DOCUMENTACAO_OG_EXPORTACAO_DIRETA": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_FACILITADOR_ROMANEIO": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
     "DOCUMENTACAO_OG_FECHAMENTO_FINANCEIRO": {
       "fontes": [],
       "ponto_de_entrada": [],
@@ -1223,6 +1241,15 @@
       "downloads": []
     },
     "DOCUMENTACAO_OG_REPLICADOR_ROMANEIO": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_SELECAO_LOTES_ROMANEIO": {
       "fontes": [],
       "ponto_de_entrada": [],
       "totais": {
