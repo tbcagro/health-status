@@ -1015,7 +1015,34 @@
       },
       "downloads": []
     },
+    "DICIONARIOS_FIN_CESSAO_DERIVATIVOS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
     "DICIONARIOS_FIN_GESTAO_PROJETOS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DICIONARIOS_FIN_RDV": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DICIONARIOS_FIS": {
       "fontes": [],
       "ponto_de_entrada": [],
       "totais": {
@@ -1060,15 +1087,6 @@
       },
       "downloads": []
     },
-    "DOCS_DICIONARIO-RDV": {
-      "fontes": [],
-      "ponto_de_entrada": [],
-      "totais": {
-        "fontes": 0,
-        "pontos_entrada": 0
-      },
-      "downloads": []
-    },
     "DOCS_LEGADO": {
       "fontes": [],
       "ponto_de_entrada": [],
@@ -1088,6 +1106,15 @@
       "downloads": []
     },
     "DOCUMENTACAO_FIN_GESTAO_PROJETOS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_FIS_CONFIGURADOR_TRIBUTOS": {
       "fontes": [],
       "ponto_de_entrada": [],
       "totais": {
@@ -5875,29 +5902,9 @@
     },
     "FIS_CONFIGURADOR_TRIBUTOS": {
       "origem": "gestao_projetos",
-      "projeto": "000013",
-      "descricao": "CONFIGURADOR DE TRIBUTOS",
+      "projeto": "000025",
+      "descricao": "TEMPLATE FIS",
       "release_referencia": "12.1.2510",
-      "SX2": {
-        "registros": [
-          {
-            "X2_CHAVE": "F20",
-            "X2_NOME": "",
-            "operacao": "Inclusão ou Alteração"
-          },
-          {
-            "X2_CHAVE": "YA7",
-            "X2_NOME": "",
-            "operacao": "Inclusão ou Alteração"
-          },
-          {
-            "X2_CHAVE": "YAW",
-            "X2_NOME": "",
-            "operacao": "Inclusão ou Alteração"
-          }
-        ],
-        "total": 3
-      },
       "SX3": {
         "registros": [
           {
@@ -6076,6 +6083,21 @@
           }
         ],
         "total": 29
+      },
+      "SX2": {
+        "registros": [
+          {
+            "X2_CHAVE": "YA7",
+            "X2_NOME": "",
+            "operacao": "Inclusão ou Alteração"
+          },
+          {
+            "X2_CHAVE": "YAW",
+            "X2_NOME": "",
+            "operacao": "Inclusão ou Alteração"
+          }
+        ],
+        "total": 2
       },
       "SIX": {
         "registros": [
