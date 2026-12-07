@@ -1006,6 +1006,15 @@
       },
       "downloads": []
     },
+    "DICIONARIOS_EST": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
     "DICIONARIOS_FAT": {
       "fontes": [],
       "ponto_de_entrada": [],
@@ -1349,6 +1358,15 @@
       "downloads": []
     },
     "DOCUMENTACAO__MODELO": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "EST_DICIONARIO": {
       "fontes": [],
       "ponto_de_entrada": [],
       "totais": {
