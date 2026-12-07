@@ -1114,6 +1114,15 @@
       },
       "downloads": []
     },
+    "DOCUMENTACAO_FIN_CESSAO_CREDITO": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
     "DOCUMENTACAO_FIN_GESTAO_PROJETOS": {
       "fontes": [],
       "ponto_de_entrada": [],
