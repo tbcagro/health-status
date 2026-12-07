@@ -1204,7 +1204,88 @@
       },
       "downloads": []
     },
+    "DOCUMENTACAO_UBA_CLASSIFICACAO_SUB_TIPOS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBA_EMBLOCAMENTO_AUTOMATICO_HVI": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBA_EMBLOCAMENTO_TRANSF_FARDOS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBA_INTEGRACAO_TALHAO_PIMS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBA_PRECIFICACAO_FIXACAO_AGIOS_DESAGIOS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBS_CONTROLE_CAMPO_SEMENTES": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBS_DIRECIONAMENTO": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBS_PRODUCAO_TSI_TROCA_EMBALAGEM": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
     "DOCUMENTACAO_UBS_QUALIDADE_SEMENTES": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_UBS_SELECAO_LOTES": {
       "fontes": [],
       "ponto_de_entrada": [],
       "totais": {
