@@ -1123,6 +1123,69 @@
       },
       "downloads": []
     },
+    "DOCUMENTACAO_OG_BARTER": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_BONUS_AGIOS_DESAGIOS": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_CLASSIFICACAO_DE_CARGA": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_CLASSIFICACAO_REDUZIDA": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_COMPRA_VENDA_ENTIDADES": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_FECHAMENTO_FINANCEIRO": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
+    "DOCUMENTACAO_OG_REPLICADOR_ROMANEIO": {
+      "fontes": [],
+      "ponto_de_entrada": [],
+      "totais": {
+        "fontes": 0,
+        "pontos_entrada": 0
+      },
+      "downloads": []
+    },
     "DOCUMENTACAO_UBS_QUALIDADE_SEMENTES": {
       "fontes": [],
       "ponto_de_entrada": [],
